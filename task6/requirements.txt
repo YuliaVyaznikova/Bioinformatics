@@ -1,0 +1,5 @@
+fastjsonschema==2.22.2
+meeko==0.5.0
+py3Dmol==2.0.3
+shiboken6==6.7.2
+tqdm==4.70.1

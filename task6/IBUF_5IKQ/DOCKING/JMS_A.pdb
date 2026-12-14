@@ -1,0 +1,39 @@
+HETATM    1  OXT JMS A 602      24.469  51.205  19.448  1.00 32.12           O  
+HETATM    2  C7  JMS A 602      24.662  50.209  18.706  1.00 33.97           C  
+HETATM    3  OH  JMS A 602      25.764  49.609  18.746  1.00 32.97           O  
+HETATM    4  C1  JMS A 602      23.558  49.727  17.789  1.00 40.30           C  
+HETATM    5  C6  JMS A 602      23.587  48.418  17.325  1.00 37.21           C  
+HETATM    6  C5  JMS A 602      22.581  47.959  16.495  1.00 37.87           C  
+HETATM    7  C4  JMS A 602      21.546  48.807  16.133  1.00 37.64           C  
+HETATM    8  C3  JMS A 602      21.511  50.110  16.608  1.00 37.85           C  
+HETATM    9  C2  JMS A 602      22.520  50.584  17.432  1.00 36.21           C  
+HETATM   10  N   JMS A 602      22.532  51.922  17.930  1.00 36.43           N  
+HETATM   11  C1B JMS A 602      21.527  52.897  17.643  1.00 44.92           C  
+HETATM   12  C2B JMS A 602      20.909  53.498  18.731  1.00 45.21           C  
+HETATM   13 CL1  JMS A 602      21.357  53.034  20.347  1.00 41.53          CL  
+HETATM   14  C3B JMS A 602      19.934  54.463  18.555  1.00 45.84           C  
+HETATM   15  C7B JMS A 602      19.271  55.089  19.764  1.00 44.56           C  
+HETATM   16  C4B JMS A 602      19.569  54.847  17.277  1.00 45.52           C  
+HETATM   17  C5B JMS A 602      20.184  54.264  16.182  1.00 44.20           C  
+HETATM   18  C6B JMS A 602      21.164  53.299  16.354  1.00 46.77           C  
+HETATM   19 CL2  JMS A 602      21.894  52.617  14.923  1.00 56.18          CL  
+CONECT    1    2
+CONECT    2    1    3    3    4
+CONECT    3    2    2
+CONECT    4    2    5    5    9
+CONECT    5    4    4    6
+CONECT    6    5    7    7
+CONECT    7    6    6    8
+CONECT    8    7    9    9
+CONECT    9    4    8    8   10
+CONECT   10    9   11
+CONECT   11   10   12   12   18
+CONECT   12   11   11   13   14
+CONECT   13   12
+CONECT   14   12   15   16   16
+CONECT   15   14
+CONECT   16   14   14   17
+CONECT   17   16   18   18
+CONECT   18   11   17   17   19
+CONECT   19   18
+END
