@@ -18,8 +18,8 @@ AutoDock Vina v1.2.5
 #################################################################
 
 Scoring function : vina
-Rigid receptor: /workspace/task6/IBUF_5IKQ/DOCKING/5IKQ_prot_A.pdbqt
-Ligand: /workspace/task6/IBUF_5IKQ/DOCKING/IBUF/IBUF.pdbqt
+Rigid receptor: IBUF_5IKQ/DOCKING/5IKQ_prot_A.pdbqt
+Ligand: IBUF_5IKQ/DOCKING/IBUF/IBUF.pdbqt
 Grid center: X 22.518 Y 51.524 Z 17.635
 Grid size  : X 12.986 Y 14.26 Z 10.848
 Grid space : 0.375
@@ -33,45 +33,45 @@ Performing docking (random seed: 2026) ...
 |----|----|----|----|----|----|----|----|----|----|
 ***************************************************
 done.
-ENERGY FROM SEARCH: -9.69095
+ENERGY FROM SEARCH: -9.72104
 FINAL ENERGY: 
-Estimated Free Energy of Binding   : -7.357 (kcal/mol) [=(1)+(2)+(3)-(4)]
-(1) Final Intermolecular Energy    : -9.292 (kcal/mol)
-    Ligand - Receptor              : -9.292 (kcal/mol)
+Estimated Free Energy of Binding   : -7.381 (kcal/mol) [=(1)+(2)+(3)-(4)]
+(1) Final Intermolecular Energy    : -9.323 (kcal/mol)
+    Ligand - Receptor              : -9.323 (kcal/mol)
     Ligand - Flex side chains      : 0.000 (kcal/mol)
-(2) Final Total Internal Energy    : -0.399 (kcal/mol)
-    Ligand                         : -0.399 (kcal/mol)
+(2) Final Total Internal Energy    : -0.398 (kcal/mol)
+    Ligand                         : -0.398 (kcal/mol)
     Flex   - Receptor              : 0.000 (kcal/mol)
     Flex   - Flex side chains      : 0.000 (kcal/mol)
-(3) Torsional Free Energy          : 1.935 (kcal/mol)
-(4) Unbound System's Energy        : -0.399 (kcal/mol)
-ENERGY FROM SEARCH: -9.671
+(3) Torsional Free Energy          : 1.942 (kcal/mol)
+(4) Unbound System's Energy        : -0.398 (kcal/mol)
+ENERGY FROM SEARCH: -9.675
 FINAL ENERGY: 
-Estimated Free Energy of Binding   : -7.341 (kcal/mol) [=(1)+(2)+(3)-(4)]
-(1) Final Intermolecular Energy    : -9.113 (kcal/mol)
-    Ligand - Receptor              : -9.113 (kcal/mol)
+Estimated Free Energy of Binding   : -7.345 (kcal/mol) [=(1)+(2)+(3)-(4)]
+(1) Final Intermolecular Energy    : -9.120 (kcal/mol)
+    Ligand - Receptor              : -9.120 (kcal/mol)
     Ligand - Flex side chains      : 0.000 (kcal/mol)
-(2) Final Total Internal Energy    : -0.558 (kcal/mol)
-    Ligand                         : -0.558 (kcal/mol)
+(2) Final Total Internal Energy    : -0.554 (kcal/mol)
+    Ligand                         : -0.554 (kcal/mol)
     Flex   - Receptor              : 0.000 (kcal/mol)
     Flex   - Flex side chains      : 0.000 (kcal/mol)
-(3) Torsional Free Energy          : 1.931 (kcal/mol)
-(4) Unbound System's Energy        : -0.399 (kcal/mol)
-ENERGY FROM SEARCH: -9.561
+(3) Torsional Free Energy          : 1.932 (kcal/mol)
+(4) Unbound System's Energy        : -0.398 (kcal/mol)
+ENERGY FROM SEARCH: -9.568
 FINAL ENERGY: 
-Estimated Free Energy of Binding   : -7.254 (kcal/mol) [=(1)+(2)+(3)-(4)]
-(1) Final Intermolecular Energy    : -9.091 (kcal/mol)
-    Ligand - Receptor              : -9.091 (kcal/mol)
+Estimated Free Energy of Binding   : -7.260 (kcal/mol) [=(1)+(2)+(3)-(4)]
+(1) Final Intermolecular Energy    : -9.086 (kcal/mol)
+    Ligand - Receptor              : -9.086 (kcal/mol)
     Ligand - Flex side chains      : 0.000 (kcal/mol)
-(2) Final Total Internal Energy    : -0.470 (kcal/mol)
-    Ligand                         : -0.470 (kcal/mol)
+(2) Final Total Internal Energy    : -0.483 (kcal/mol)
+    Ligand                         : -0.483 (kcal/mol)
     Flex   - Receptor              : 0.000 (kcal/mol)
     Flex   - Flex side chains      : 0.000 (kcal/mol)
-(3) Torsional Free Energy          : 1.908 (kcal/mol)
-(4) Unbound System's Energy        : -0.399 (kcal/mol)
+(3) Torsional Free Energy          : 1.910 (kcal/mol)
+(4) Unbound System's Energy        : -0.398 (kcal/mol)
 ENERGY FROM SEARCH: -9.556
 FINAL ENERGY: 
-Estimated Free Energy of Binding   : -7.250 (kcal/mol) [=(1)+(2)+(3)-(4)]
+Estimated Free Energy of Binding   : -7.251 (kcal/mol) [=(1)+(2)+(3)-(4)]
 (1) Final Intermolecular Energy    : -9.104 (kcal/mol)
     Ligand - Receptor              : -9.104 (kcal/mol)
     Ligand - Flex side chains      : 0.000 (kcal/mol)
@@ -80,31 +80,7 @@ Estimated Free Energy of Binding   : -7.250 (kcal/mol) [=(1)+(2)+(3)-(4)]
     Flex   - Receptor              : 0.000 (kcal/mol)
     Flex   - Flex side chains      : 0.000 (kcal/mol)
 (3) Torsional Free Energy          : 1.907 (kcal/mol)
-(4) Unbound System's Energy        : -0.399 (kcal/mol)
-ENERGY FROM SEARCH: -9.530
-FINAL ENERGY: 
-Estimated Free Energy of Binding   : -7.229 (kcal/mol) [=(1)+(2)+(3)-(4)]
-(1) Final Intermolecular Energy    : -9.053 (kcal/mol)
-    Ligand - Receptor              : -9.053 (kcal/mol)
-    Ligand - Flex side chains      : 0.000 (kcal/mol)
-(2) Final Total Internal Energy    : -0.477 (kcal/mol)
-    Ligand                         : -0.477 (kcal/mol)
-    Flex   - Receptor              : 0.000 (kcal/mol)
-    Flex   - Flex side chains      : 0.000 (kcal/mol)
-(3) Torsional Free Energy          : 1.902 (kcal/mol)
-(4) Unbound System's Energy        : -0.399 (kcal/mol)
-ENERGY FROM SEARCH: -9.146
-FINAL ENERGY: 
-Estimated Free Energy of Binding   : -6.926 (kcal/mol) [=(1)+(2)+(3)-(4)]
-(1) Final Intermolecular Energy    : -8.859 (kcal/mol)
-    Ligand - Receptor              : -8.859 (kcal/mol)
-    Ligand - Flex side chains      : 0.000 (kcal/mol)
-(2) Final Total Internal Energy    : -0.287 (kcal/mol)
-    Ligand                         : -0.287 (kcal/mol)
-    Flex   - Receptor              : 0.000 (kcal/mol)
-    Flex   - Flex side chains      : 0.000 (kcal/mol)
-(3) Torsional Free Energy          : 1.822 (kcal/mol)
-(4) Unbound System's Energy        : -0.399 (kcal/mol)
+(4) Unbound System's Energy        : -0.398 (kcal/mol)
 ENERGY FROM SEARCH: -9.108
 FINAL ENERGY: 
 Estimated Free Energy of Binding   : -6.896 (kcal/mol) [=(1)+(2)+(3)-(4)]
@@ -116,7 +92,19 @@ Estimated Free Energy of Binding   : -6.896 (kcal/mol) [=(1)+(2)+(3)-(4)]
     Flex   - Receptor              : 0.000 (kcal/mol)
     Flex   - Flex side chains      : 0.000 (kcal/mol)
 (3) Torsional Free Energy          : 1.814 (kcal/mol)
-(4) Unbound System's Energy        : -0.399 (kcal/mol)
+(4) Unbound System's Energy        : -0.398 (kcal/mol)
+ENERGY FROM SEARCH: -9.079
+FINAL ENERGY: 
+Estimated Free Energy of Binding   : -6.873 (kcal/mol) [=(1)+(2)+(3)-(4)]
+(1) Final Intermolecular Energy    : -8.566 (kcal/mol)
+    Ligand - Receptor              : -8.566 (kcal/mol)
+    Ligand - Flex side chains      : 0.000 (kcal/mol)
+(2) Final Total Internal Energy    : -0.512 (kcal/mol)
+    Ligand                         : -0.512 (kcal/mol)
+    Flex   - Receptor              : 0.000 (kcal/mol)
+    Flex   - Flex side chains      : 0.000 (kcal/mol)
+(3) Torsional Free Energy          : 1.808 (kcal/mol)
+(4) Unbound System's Energy        : -0.398 (kcal/mol)
 ENERGY FROM SEARCH: -8.998
 FINAL ENERGY: 
 Estimated Free Energy of Binding   : -6.809 (kcal/mol) [=(1)+(2)+(3)-(4)]
@@ -128,10 +116,10 @@ Estimated Free Energy of Binding   : -6.809 (kcal/mol) [=(1)+(2)+(3)-(4)]
     Flex   - Receptor              : 0.000 (kcal/mol)
     Flex   - Flex side chains      : 0.000 (kcal/mol)
 (3) Torsional Free Energy          : 1.791 (kcal/mol)
-(4) Unbound System's Energy        : -0.399 (kcal/mol)
+(4) Unbound System's Energy        : -0.398 (kcal/mol)
 ENERGY FROM SEARCH: -8.608
 FINAL ENERGY: 
-Estimated Free Energy of Binding   : -6.499 (kcal/mol) [=(1)+(2)+(3)-(4)]
+Estimated Free Energy of Binding   : -6.500 (kcal/mol) [=(1)+(2)+(3)-(4)]
 (1) Final Intermolecular Energy    : -8.150 (kcal/mol)
     Ligand - Receptor              : -8.150 (kcal/mol)
     Ligand - Flex side chains      : 0.000 (kcal/mol)
@@ -140,17 +128,29 @@ Estimated Free Energy of Binding   : -6.499 (kcal/mol) [=(1)+(2)+(3)-(4)]
     Flex   - Receptor              : 0.000 (kcal/mol)
     Flex   - Flex side chains      : 0.000 (kcal/mol)
 (3) Torsional Free Energy          : 1.710 (kcal/mol)
-(4) Unbound System's Energy        : -0.399 (kcal/mol)
+(4) Unbound System's Energy        : -0.398 (kcal/mol)
+ENERGY FROM SEARCH: -8.432
+FINAL ENERGY: 
+Estimated Free Energy of Binding   : -6.360 (kcal/mol) [=(1)+(2)+(3)-(4)]
+(1) Final Intermolecular Energy    : -8.194 (kcal/mol)
+    Ligand - Receptor              : -8.194 (kcal/mol)
+    Ligand - Flex side chains      : 0.000 (kcal/mol)
+(2) Final Total Internal Energy    : -0.238 (kcal/mol)
+    Ligand                         : -0.238 (kcal/mol)
+    Flex   - Receptor              : 0.000 (kcal/mol)
+    Flex   - Flex side chains      : 0.000 (kcal/mol)
+(3) Torsional Free Energy          : 1.673 (kcal/mol)
+(4) Unbound System's Energy        : -0.398 (kcal/mol)
 
 mode |   affinity | dist from best mode
      | (kcal/mol) | rmsd l.b.| rmsd u.b.
 -----+------------+----------+----------
-   1      -7.3569     0.0000     0.0000
-   2      -7.3412     1.5736     1.9780
-   3      -7.2540     3.5214     6.2885
-   4      -7.2502     3.0087     5.6950
-   5      -7.2293     1.4028     2.0721
-   6      -6.9256     3.3190     6.1455
-   7      -6.8957     1.7475     2.4980
-   8      -6.8085     1.6266     1.9972
-   9      -6.4995     2.7348     5.8273
+   1      -7.3812     0.0000     0.0000
+   2      -7.3447     1.4641     1.8890
+   3      -7.2602     3.4954     6.2732
+   4      -7.2507     2.9884     5.7191
+   5      -6.8962     1.7519     2.5238
+   6      -6.8728     3.4057     6.1339
+   7      -6.8090     1.5909     1.9781
+   8      -6.4999     2.7100     5.8243
+   9      -6.3603     3.0808     6.1075

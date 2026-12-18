@@ -1,0 +1,8 @@
+* text=auto eol=lf
+vina binary
+*.png binary
+*.zip binary
+*.pdb whitespace=-trailing-space
+*.pdbqt whitespace=-trailing-space
+*.sdf whitespace=-trailing-space
+*.log whitespace=-trailing-space

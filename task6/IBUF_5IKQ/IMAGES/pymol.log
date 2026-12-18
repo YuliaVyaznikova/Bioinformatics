@@ -1,4 +1,9 @@
-/workspace/task6/IBUF_5IKQ/IMAGES/target.png
-/workspace/task6/IBUF_5IKQ/IMAGES/ligand.png
-/workspace/task6/IBUF_5IKQ/IMAGES/gridbox.png
-/workspace/task6/IBUF_5IKQ/IMAGES/docking.png
+PyMOL>viewport 1500,1000
+PyMOL>viewport 1500,1000
+PyMOL>viewport 1500,1000
+PyMOL>viewport 1500,1000
+PyMOL 3.2.0a
+target.png
+ligand.png
+gridbox.png
+docking.png
